@@ -1,0 +1,998 @@
+[
+  {
+    "name": "arc130",
+    "measuredFrom": "gcode",
+    "text": "U1-BIN-042",
+    "pitch": 1.3,
+    "lower": false,
+    "heads": 2,
+    "blank": false,
+    "wall": "arachne",
+    "size": 3540,
+    "verdict": "match",
+    "jsQR": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "zxing": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "allDecodedMatch": true,
+    "splits": 1,
+    "recovered": [
+      2
+    ],
+    "widths": [
+      6,
+      6,
+      6
+    ],
+    "footprint": "62561cea0899bac71736d8bae7f5d7e44d1ba369856a6760d8b51156e41ff324",
+    "rawSha256": "87c2d3e7d3a0347a91842fb9ca2d077aedcad0b30608457067651c3e10fc8444"
+  },
+  {
+    "name": "arc160",
+    "measuredFrom": "gcode",
+    "text": "U1-BIN-042",
+    "pitch": 1.6,
+    "lower": false,
+    "heads": 2,
+    "blank": false,
+    "wall": "arachne",
+    "size": 4373,
+    "verdict": "match",
+    "jsQR": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "zxing": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "allDecodedMatch": true,
+    "splits": 1,
+    "recovered": [
+      2
+    ],
+    "widths": [
+      6,
+      6,
+      6
+    ],
+    "footprint": "f72002397e52e2e257ae004c100eddfba114823b4b0e79bb8b309d947d21cb42",
+    "rawSha256": "3b3d8773ae9bf911983da35dfee246d005f30b1c8415b109fb1802205a1fcb1e"
+  },
+  {
+    "name": "blank",
+    "measuredFrom": "gcode",
+    "text": "U1-BIN-042",
+    "pitch": 1.35,
+    "lower": false,
+    "heads": 1,
+    "blank": true,
+    "wall": "classic",
+    "size": 534,
+    "verdict": "one",
+    "jsQR": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "zxing": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "allDecodedMatch": null,
+    "splits": 0,
+    "recovered": [],
+    "widths": [
+      0,
+      0,
+      0
+    ],
+    "footprint": "f7a715be0fb51fda328670408f4ff4d8e5b557d792a578d5c21bc4092429d1f2",
+    "rawSha256": "a180120e7cc9cdc52c12fa08dd4770c7724a41d22216eb4755f903aeb1493d29"
+  },
+  {
+    "name": "duo105",
+    "measuredFrom": "gcode",
+    "text": "U1-BIN-042",
+    "pitch": 1.05,
+    "lower": false,
+    "heads": 2,
+    "blank": false,
+    "wall": "classic",
+    "size": 1726,
+    "verdict": "match",
+    "jsQR": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "zxing": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "allDecodedMatch": true,
+    "splits": 1,
+    "recovered": [
+      2
+    ],
+    "widths": [
+      4,
+      4,
+      4
+    ],
+    "footprint": "3cd57054687edb2e50ffd42959c01d1af623d98bd6f3106c5c3da962658e97bc",
+    "rawSha256": "19249e4ef3f05b499e8ab6feb25c59472a48b772e5e7662143f423dfccb30bc5"
+  },
+  {
+    "name": "duo130",
+    "measuredFrom": "gcode",
+    "text": "U1-BIN-042",
+    "pitch": 1.3,
+    "lower": false,
+    "heads": 2,
+    "blank": false,
+    "wall": "classic",
+    "size": 2102,
+    "verdict": "match",
+    "jsQR": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "zxing": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "allDecodedMatch": true,
+    "splits": 1,
+    "recovered": [
+      2
+    ],
+    "widths": [
+      2,
+      3,
+      2
+    ],
+    "footprint": "9ad29ee57f95f6cdf3c10926576f8cf54a5401fc7645d89b8c95f6d2c1a9a6c3",
+    "rawSha256": "8c8df8dcf61bf46fbd2aadf2086313a2f92575953f8b3141b14dd68f416f7a01"
+  },
+  {
+    "name": "duo160",
+    "measuredFrom": "gcode",
+    "text": "U1-BIN-042",
+    "pitch": 1.6,
+    "lower": false,
+    "heads": 2,
+    "blank": false,
+    "wall": "classic",
+    "size": 2598,
+    "verdict": "match",
+    "jsQR": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "zxing": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "allDecodedMatch": true,
+    "splits": 1,
+    "recovered": [
+      2
+    ],
+    "widths": [
+      6,
+      6,
+      5
+    ],
+    "footprint": "3640fbdeb4671b8aeb8241ba6f08f137237f9068994d805bc837ad32c92949e6",
+    "rawSha256": "0d24d9b6cb170be9bf1df24f955551bdda021254b08dfa063f085d9d48e5bc49"
+  },
+  {
+    "name": "duo220",
+    "measuredFrom": "gcode",
+    "text": "U1-BIN-042",
+    "pitch": 2.2,
+    "lower": false,
+    "heads": 2,
+    "blank": false,
+    "wall": "classic",
+    "size": 3868,
+    "verdict": "match",
+    "jsQR": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "zxing": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "allDecodedMatch": true,
+    "splits": 1,
+    "recovered": [
+      2
+    ],
+    "widths": [
+      6,
+      6,
+      6
+    ],
+    "footprint": "919b04615cacbc2657becef93d9f148277d17a0dd629b970472664a0389ee986",
+    "rawSha256": "8317a6f236542d40f472fbfe52c0f8edb1ba16e765c31224d279c8d1421c917c"
+  },
+  {
+    "name": "duo70",
+    "measuredFrom": "gcode",
+    "text": "U1-BIN-042",
+    "pitch": 0.7,
+    "lower": false,
+    "heads": 2,
+    "blank": false,
+    "wall": "classic",
+    "size": 942,
+    "verdict": "match",
+    "jsQR": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    "zxing": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "allDecodedMatch": true,
+    "splits": 1,
+    "recovered": [
+      2
+    ],
+    "widths": [
+      6,
+      5,
+      5
+    ],
+    "footprint": "d8ad11d61a78a679d97b9bbfaf33fa114c9aacdc667516d91b14f9d6bb804445",
+    "rawSha256": "d379a486ec0b2c920db8e02d6c7abf45e696559dfbee0106b466fe354853cd6f"
+  },
+  {
+    "name": "duo85",
+    "measuredFrom": "gcode",
+    "text": "U1-BIN-042",
+    "pitch": 0.85,
+    "lower": false,
+    "heads": 2,
+    "blank": false,
+    "wall": "classic",
+    "size": 1095,
+    "verdict": "match",
+    "jsQR": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "zxing": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "allDecodedMatch": true,
+    "splits": 1,
+    "recovered": [
+      2
+    ],
+    "widths": [
+      4,
+      4,
+      6
+    ],
+    "footprint": "1373f1d710d16eca926e911f3d2ca578f3541cdb9aaabd1781d278d40d9a3051",
+    "rawSha256": "73aba8abc83e2b4f35f6537f6e1ad2d0a0370c2737b2828176fa97244cc3c504"
+  },
+  {
+    "name": "duo95",
+    "measuredFrom": "gcode",
+    "text": "U1-BIN-042",
+    "pitch": 0.95,
+    "lower": false,
+    "heads": 2,
+    "blank": false,
+    "wall": "classic",
+    "size": 1431,
+    "verdict": "match",
+    "jsQR": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "zxing": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "allDecodedMatch": true,
+    "splits": 1,
+    "recovered": [
+      2
+    ],
+    "widths": [
+      5,
+      5,
+      5
+    ],
+    "footprint": "9f4bac1f6fefcc46e6c0533b45348e238fb94c0d4d019cdbcdcd7b8e1bc6ace9",
+    "rawSha256": "30423709bce3a8ea8d3dd04e74a1eb921bfc1e46b6bb35b7e21e4ca7d5687669"
+  },
+  {
+    "name": "inverted",
+    "measuredFrom": "gcode",
+    "text": "SPARE-108",
+    "pitch": 1.35,
+    "lower": false,
+    "heads": 2,
+    "blank": false,
+    "wall": "classic",
+    "size": 2071,
+    "verdict": "match",
+    "jsQR": [
+      0,
+      1,
+      0,
+      1,
+      1,
+      0
+    ],
+    "zxing": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "allDecodedMatch": true,
+    "splits": 1,
+    "recovered": [
+      1
+    ],
+    "widths": [
+      2,
+      3,
+      2
+    ],
+    "footprint": "6a3b77a3ffe088ea64786a00ee5d01047baf773962405c187894bce84e2b254c",
+    "rawSha256": "c69a950477946e4315dee2ed04549019409f4b8b23bd4e4141914a8502e21dbf"
+  },
+  {
+    "name": "lost",
+    "measuredFrom": "gcode",
+    "text": "U1-BIN-042",
+    "pitch": 1.35,
+    "lower": false,
+    "heads": 3,
+    "blank": false,
+    "wall": "classic",
+    "size": 2008,
+    "verdict": "contrast",
+    "jsQR": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "zxing": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "allDecodedMatch": null,
+    "splits": 3,
+    "recovered": [
+      6
+    ],
+    "widths": [
+      0,
+      0,
+      0
+    ],
+    "footprint": "39c4bc4f0f7f31ee61495c5ee33151e019c5980ecae059a65158b7fc0093e0ed",
+    "rawSha256": "716bd94d8f346b1d47c612b9d2f215c0312f19a779074eaea7f2d85024ce7931"
+  },
+  {
+    "name": "p100",
+    "measuredFrom": "gcode",
+    "text": "U1-BIN-042",
+    "pitch": 1,
+    "lower": false,
+    "heads": 3,
+    "blank": false,
+    "wall": "classic",
+    "size": 1692,
+    "verdict": "match",
+    "jsQR": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "zxing": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "allDecodedMatch": true,
+    "splits": 3,
+    "recovered": [
+      6
+    ],
+    "widths": [
+      4,
+      4,
+      5
+    ],
+    "footprint": "38d38ecc9d5991aa7b222be76c876e6b7297027c77e4cc69d596ec79e85af91d",
+    "rawSha256": "addc9bc4d101bee01b02b6dce6e5dd7361d54a12356387151e9fd85ef571a1f1"
+  },
+  {
+    "name": "p115",
+    "measuredFrom": "gcode",
+    "text": "U1-BIN-042",
+    "pitch": 1.15,
+    "lower": false,
+    "heads": 3,
+    "blank": false,
+    "wall": "classic",
+    "size": 1843,
+    "verdict": "match",
+    "jsQR": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "zxing": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "allDecodedMatch": true,
+    "splits": 3,
+    "recovered": [
+      6
+    ],
+    "widths": [
+      1,
+      2,
+      2
+    ],
+    "footprint": "3f73b5a62379278ce118870590263043ee99f441a8edcc6277fb80eaf7c8f9ca",
+    "rawSha256": "23c6bc7a11d627537775788fb0fe814cdbe87562b02bd8e4ea3018d24f379a89"
+  },
+  {
+    "name": "p160",
+    "measuredFrom": "gcode",
+    "text": "U1-BIN-042",
+    "pitch": 1.6,
+    "lower": false,
+    "heads": 3,
+    "blank": false,
+    "wall": "classic",
+    "size": 3030,
+    "verdict": "match",
+    "jsQR": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "zxing": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "allDecodedMatch": true,
+    "splits": 3,
+    "recovered": [
+      6
+    ],
+    "widths": [
+      4,
+      3,
+      4
+    ],
+    "footprint": "b8714e9e38aa1d9931aef881649443f9f78473108ad42006c8ebce3ae8947646",
+    "rawSha256": "e9c679dca138e5a7068afbef3558b0c769cf4d35d7dd97699fd212447dccf22b"
+  },
+  {
+    "name": "p180",
+    "measuredFrom": "gcode",
+    "text": "U1-BIN-042",
+    "pitch": 1.8,
+    "lower": false,
+    "heads": 3,
+    "blank": false,
+    "wall": "classic",
+    "size": 2834,
+    "verdict": "match",
+    "jsQR": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "zxing": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "allDecodedMatch": true,
+    "splits": 3,
+    "recovered": [
+      6
+    ],
+    "widths": [
+      4,
+      3,
+      4
+    ],
+    "footprint": "a8e3adf4140a781d693cb5675cf4b8f3aad048995e52f65c7550de68de9e722a",
+    "rawSha256": "14b1fe7d355ae10af06a6ec0cb92bf7de07f38d6c071d78e7b738861088460af"
+  },
+  {
+    "name": "p205",
+    "measuredFrom": "gcode",
+    "text": "U1-BIN-042",
+    "pitch": 2.05,
+    "lower": false,
+    "heads": 3,
+    "blank": false,
+    "wall": "classic",
+    "size": 3858,
+    "verdict": "match",
+    "jsQR": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "zxing": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "allDecodedMatch": true,
+    "splits": 3,
+    "recovered": [
+      6
+    ],
+    "widths": [
+      4,
+      3,
+      4
+    ],
+    "footprint": "f1a66ebb82748015ed8670e144523ab52c93616f66d74f96cb62a3c050b4b1aa",
+    "rawSha256": "960d584b105e2cc4ee7e127f95dfeb77bcfc65ad88608cd387592854aab1799b"
+  },
+  {
+    "name": "p270",
+    "measuredFrom": "gcode",
+    "text": "U1-BIN-042",
+    "pitch": 2.7,
+    "lower": false,
+    "heads": 3,
+    "blank": false,
+    "wall": "classic",
+    "size": 5548,
+    "verdict": "match",
+    "jsQR": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "zxing": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "allDecodedMatch": true,
+    "splits": 3,
+    "recovered": [
+      6
+    ],
+    "widths": [
+      4,
+      3,
+      5
+    ],
+    "footprint": "1c055b9f663b488a0e5ee43a1deae71d5dc8c1b2cb21aebd89ee693e8d305565",
+    "rawSha256": "31d65010e7e88e09cf7a2dc09433635522400f3d9126a5db70a1b68ba6da2cfb"
+  },
+  {
+    "name": "p65",
+    "measuredFrom": "gcode",
+    "text": "U1-BIN-042",
+    "pitch": 0.65,
+    "lower": false,
+    "heads": 3,
+    "blank": false,
+    "wall": "classic",
+    "size": 1292,
+    "verdict": "match",
+    "jsQR": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "zxing": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "allDecodedMatch": true,
+    "splits": 3,
+    "recovered": [
+      6
+    ],
+    "widths": [
+      4,
+      4,
+      5
+    ],
+    "footprint": "1fb847c94570f62c5a5961dda04e042278efc6ea74aa39f6d85fd99e69412a2c",
+    "rawSha256": "47e1b4cd88fea41e14cf1cfc9e83c657830347e0bcf9bae94e532537d6fc75d2"
+  },
+  {
+    "name": "p80",
+    "measuredFrom": "gcode",
+    "text": "U1-BIN-042",
+    "pitch": 0.8,
+    "lower": false,
+    "heads": 3,
+    "blank": false,
+    "wall": "classic",
+    "size": 1380,
+    "verdict": "match",
+    "jsQR": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "zxing": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "allDecodedMatch": true,
+    "splits": 3,
+    "recovered": [
+      6
+    ],
+    "widths": [
+      4,
+      4,
+      4
+    ],
+    "footprint": "d9fd05f8df9f84578cd7bf2b4912503b61a78016f40ece4d6b1153a33d2ccf21",
+    "rawSha256": "d9d2f59e168fab60221665751f4cc660c5352b20da294cffc67a031d26559ebd"
+  },
+  {
+    "name": "reverse",
+    "measuredFrom": "gcode",
+    "text": "U1-BIN-042",
+    "pitch": 1.35,
+    "lower": true,
+    "heads": 2,
+    "blank": false,
+    "wall": "classic",
+    "size": 3633,
+    "verdict": "match",
+    "jsQR": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "zxing": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "allDecodedMatch": true,
+    "splits": 1,
+    "recovered": [
+      2
+    ],
+    "widths": [
+      3,
+      4,
+      4
+    ],
+    "footprint": "0de2a1381344b087c28316be8265a68ab126d197e7831c54c237cb470a2b72e8",
+    "rawSha256": "ceb9a708c1b61fe982f79095b668b17567b95ad8e250e3c034ee310c00b805f1"
+  },
+  {
+    "name": "sample",
+    "measuredFrom": "gcode",
+    "text": "U1-BIN-042",
+    "pitch": 1.35,
+    "lower": false,
+    "heads": 3,
+    "blank": false,
+    "wall": "classic",
+    "size": 2008,
+    "verdict": "match",
+    "jsQR": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "zxing": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "allDecodedMatch": true,
+    "splits": 3,
+    "recovered": [
+      6
+    ],
+    "widths": [
+      0,
+      2,
+      3
+    ],
+    "footprint": "39c4bc4f0f7f31ee61495c5ee33151e019c5980ecae059a65158b7fc0093e0ed",
+    "rawSha256": "7595003a2668b10630806152e05f9a07ef73811c5833088e34e6037c2065f8cc"
+  },
+  {
+    "name": "split4",
+    "measuredFrom": "gcode",
+    "text": "AISLE-6/BIN-127",
+    "pitch": 1.35,
+    "lower": false,
+    "heads": 4,
+    "blank": false,
+    "wall": "classic",
+    "size": 3810,
+    "verdict": "fragile",
+    "jsQR": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "zxing": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "allDecodedMatch": true,
+    "splits": 7,
+    "recovered": [
+      14
+    ],
+    "widths": [
+      0,
+      1,
+      1
+    ],
+    "footprint": "6c63f020861282e9fdcfbd92f931e6c90b635477adb1f6aef6344460e8fe24eb",
+    "rawSha256": "7a6aa2416cfecf1842b41e90083edfbf68757f34d3b80ad4f8561c60f7d7257a"
+  },
+  {
+    "name": "tiny",
+    "measuredFrom": "gcode",
+    "text": "U1-BIN-042",
+    "pitch": 0.25,
+    "lower": false,
+    "heads": 2,
+    "blank": false,
+    "wall": "classic",
+    "size": 153,
+    "verdict": "unknown",
+    "jsQR": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "zxing": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "allDecodedMatch": null,
+    "splits": 1,
+    "recovered": [],
+    "widths": [
+      0,
+      0,
+      0
+    ],
+    "footprint": "69cbbc4f3e23760949ce55bcdafb4d5b98fa776a3160b6fde3734dca72967ceb",
+    "rawSha256": "9d5e6bee6eb09235234b8090e3fdb324c1435ff63dcabef3accd33adb17bcc5c"
+  },
+  {
+    "name": "top2",
+    "measuredFrom": "gcode",
+    "text": "U1-BIN-042",
+    "pitch": 1.35,
+    "lower": false,
+    "heads": 2,
+    "blank": false,
+    "wall": "classic",
+    "size": 2154,
+    "verdict": "match",
+    "jsQR": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "zxing": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "allDecodedMatch": true,
+    "splits": 1,
+    "recovered": [
+      2
+    ],
+    "widths": [
+      2,
+      2,
+      2
+    ],
+    "footprint": "6b3ff326e53eec95749708d5fc62b37a80099ffd0399b7538b8aa5d1113e6c42",
+    "rawSha256": "e47b35cc4f8e7d31379cb2d5c411dc3af7d47e72675f8b6fc00b5a3483dcdb7d"
+  }
+]

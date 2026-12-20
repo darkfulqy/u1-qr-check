@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; worker-src blob:; img-src data: blob:; connect-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <title>U1 QR Check</title>
+    <style>
+      /*__STYLES__*/
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="wrap topbar">
+        <div class="brand">
+          <svg width="34" height="34" viewBox="0 0 36 36" aria-hidden="true">
+            <g fill="none" stroke="currentColor" stroke-width="3.1">
+              <path d="M3 3h11v11H3zM22 3h11v11H22zM3 22h11v11H3z" />
+            </g>
+            <path
+              fill="currentColor"
+              d="M7 7h3v3H7zM26 7h3v3h-3zM7 26h3v3H7z"
+            />
+            <path
+              d="m20 27 4 4 9-10"
+              fill="none"
+              stroke="#e15424"
+              stroke-width="4"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+          <span>U1 QR Check</span>
+        </div>
+        <nav>
+          <span class="offline"><b></b><span data-label="offline"></span></span>
+          <button type="button" class="subtle" id="language">EN</button>
+          <button
+            type="button"
+            id="help"
+            class="subtle"
+            data-label="help"
+          ></button>
+        </nav>
+      </div>
+    </header>
+    <main class="wrap">
+      <section class="intro">
+        <div>
+          <p class="kicker" data-label="kicker"></p>
+          <h1 data-label="title"></h1>
+          <p class="dim introText" data-label="subtitle"></p>
+        </div>
+        <div class="file-area">
+          <button type="button" class="primary" id="open">
+            <svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true">
+              <path
+                d="M10 13V2m-4 4 4-4 4 4M3 12v5h14v-5"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              /></svg
+            ><span data-label="load"></span>
+          </button>
+          <input
+            type="file"
+            id="file"
+            hidden
+            accept=".gcode,.gcode.gz,.gz,.3mf,.zip"
+          />
+          <small>.gcode · .gcode.gz · .gcode.3mf</small>
+        </div>
+      </section>
+      <div class="bar">
+        <label
+          ><span data-label="demo"></span
+          ><select id="demo"></select
+        ></label>
+        <label hidden id="plateLabel"
+          ><span data-label="plate"></span
+          ><select id="plate"></select
+        ></label>
+        <span id="name"></span
+        ><button
+          type="button"
+          id="clear"
+          class="textButton"
+          hidden
+          data-label="clear"
+        ></button>
+      </div>
+      <div id="notice" role="status" aria-live="polite"></div>
+      <section id="readout" hidden>
+        <div id="verdict" class="verdict" aria-live="polite">
+          <div class="marker" aria-hidden="true" id="symbol"></div>
+          <div class="answer">
+            <h2 id="reason"></h2>
+            <p id="explanation"></p>
+          </div>
+          <div id="counts">
+            <span><strong id="jcount"></strong>jsQR</span
+            ><span><strong id="zcount"></strong>ZXing</span>
+          </div>
+        </div>
+        <div class="layout">
+          <div class="stage">
+            <div class="controls">
+              <div class="tabbar">
+                <button type="button" id="top" data-label="top"></button
+                ><button type="button" id="bottom" data-label="bottom"></button>
+              </div>
+              <label class="layer"
+                ><span data-label="layer"></span
+                ><select id="layer"></select
+              ></label>
+            </div>
+            <div class="images">
+              <figure>
+                <figcaption>
+                  <b data-label="current"></b><span id="primaryTag"></span>
+                </figcaption>
+                <div class="paper" id="leftPanel">
+                  <canvas id="imageA" width="528" height="528"></canvas>
+                  <div class="box" id="selection" hidden></div>
+                </div>
+                <p class="micro" id="leftInfo"></p>
+              </figure>
+              <figure>
+                <figcaption>
+                  <b id="rightCaption"></b><span id="altTag"></span>
+                </figcaption>
+                <div class="paper">
+                  <canvas id="imageB" width="528" height="528"></canvas>
+                </div>
+                <p class="micro" id="rightInfo"></p>
+              </figure>
+            </div>
+            <div class="probe">
+              <div><span class="dot"></span><span id="coordinate"></span></div>
+              <button
+                type="button"
+                id="uncrop"
+                data-label="uncrop"
+                hidden
+              ></button>
+            </div>
+            <div class="stats" id="stats"></div>
+          </div>
+          <aside>
+            <div class="row">
+              <h3 data-label="palette"></h3>
+              <button
+                type="button"
+                class="textButton"
+                id="reset"
+                data-label="reset"
+              ></button>
+            </div>
+            <p class="dim" id="paletteNote"></p>
+            <div id="tools"></div>
+            <div class="recommend">
+              <p id="grouping"></p>
+              <button id="try" type="button" class="secondary"></button>
+            </div>
+            <label for="expected" class="field" data-label="expected"></label>
+            <input
+              id="expected"
+              type="text"
+              autocomplete="off"
+              autocapitalize="off"
+              spellcheck="false"
+            />
+            <div id="decoded" class="decoded">
+              <div class="row">
+                <span id="payloadLabel"></span
+                ><button type="button" id="reveal" class="textButton"></button>
+              </div>
+              <code id="value" hidden></code>
+            </div>
+          </aside>
+        </div>
+        <div class="support">
+          <section class="tablecard">
+            <div class="row">
+              <h3 data-label="samples"></h3>
+              <small class="dim" data-label="six"></small>
+            </div>
+            <div class="sampling" id="samples"></div>
+            <p class="dim" id="scanNote"></p>
+          </section>
+          <section class="tablecard">
+            <h3 data-label="width"></h3>
+            <div id="sensitivity"></div>
+            <p class="dim" data-label="widthNote"></p>
+          </section>
+        </div>
+        <section class="details">
+          <div class="row">
+            <h3 data-label="evidence"></h3>
+            <button
+              type="button"
+              class="secondary"
+              id="download"
+              data-label="export"
+            ></button>
+          </div>
+          <p id="provenance"></p>
+          <p class="dim" id="warnings"></p>
+        </section>
+      </section>
+      <footer>
+        <span data-label="legal"></span
+        ><button
+          type="button"
+          id="licenses"
+          class="textButton"
+          data-label="libraries"
+        ></button>
+      </footer>
+    </main>
+    <dialog id="modal">
+      <div class="row">
+        <h2 id="modalTitle"></h2>
+        <button
+          type="button"
+          class="subtle"
+          id="close"
+          data-label="close"
+        ></button>
+      </div>
+      <div id="manual"></div>
+      <pre hidden id="credits">__CREDITS__</pre>
+    </dialog>
+    <div id="drop" hidden data-label="drop"></div>
+    <script id="worker-code" type="text/plain">
+      __WORKER__
+    </script>
+    <script id="trace-data" type="application/json">
+      __SAMPLES__
+    </script>
+    <script>
+      /*__PROGRAM__*/
+    </script>
+  </body>
+</html>

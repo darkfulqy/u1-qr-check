@@ -1,0 +1,318 @@
+[
+  {
+    "name": "bin",
+    "measuredFrom": "gcode",
+    "text": "PART 08 V3",
+    "pitch": 1.6,
+    "lower": true,
+    "heads": 2,
+    "blank": false,
+    "wall": "classic",
+    "size": 4223,
+    "verdict": "match",
+    "jsQR": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "zxing": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "allDecodedMatch": true,
+    "splits": 1,
+    "recovered": [
+      2
+    ],
+    "widths": [
+      6,
+      6,
+      6
+    ],
+    "footprint": "7fa1d9560751ff2b771a8129a85cea90babd20387a52910b7a285e2804612cc7",
+    "rawSha256": "08057dc46321f68ca45eeec43b5a7a9f4433a3042e6c3a8bcef8607b52d86dbb"
+  },
+  {
+    "name": "empty",
+    "measuredFrom": "gcode",
+    "text": "NON-QR CONTROL",
+    "pitch": 1.6,
+    "lower": false,
+    "heads": 1,
+    "blank": true,
+    "wall": "classic",
+    "size": 637,
+    "verdict": "one",
+    "jsQR": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "zxing": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "allDecodedMatch": null,
+    "splits": 0,
+    "recovered": [],
+    "widths": [
+      0,
+      0,
+      0
+    ],
+    "footprint": "f7a715be0fb51fda328670408f4ff4d8e5b557d792a578d5c21bc4092429d1f2",
+    "rawSha256": "73e7beb062eccfc29908ec4b88c03aab808d83941604df8706ceedb33dfbee96"
+  },
+  {
+    "name": "fine",
+    "measuredFrom": "gcode",
+    "text": "TEST TOOL NINE",
+    "pitch": 0.21,
+    "lower": false,
+    "heads": 2,
+    "blank": false,
+    "wall": "classic",
+    "size": 165,
+    "verdict": "unknown",
+    "jsQR": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "zxing": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "allDecodedMatch": null,
+    "splits": 1,
+    "recovered": [],
+    "widths": [
+      0,
+      0,
+      0
+    ],
+    "footprint": "59c2826c241fefe1ec7cc6785690f29e2fd814c112f17cd4c2eb2c3707beb332",
+    "rawSha256": "3e4d16221e7ae807fcb08aef281e8721ea9958d89a79fe6427ad420093e02348"
+  },
+  {
+    "name": "invert",
+    "measuredFrom": "gcode",
+    "text": "U1-PANEL-Z",
+    "pitch": 1.9,
+    "lower": false,
+    "heads": 2,
+    "blank": false,
+    "wall": "classic",
+    "size": 2873,
+    "verdict": "match",
+    "jsQR": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "zxing": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "allDecodedMatch": true,
+    "splits": 1,
+    "recovered": [
+      1
+    ],
+    "widths": [
+      5,
+      6,
+      6
+    ],
+    "footprint": "d441550d22ef9c0bfd32070a31fb3a39dab57b0f3a06ae9a746767ec49aaaaad",
+    "rawSha256": "4c777afb459e93ecbe54750b5fc67810dea5f2b40a4fc9fe2c62f37ac7d39dae"
+  },
+  {
+    "name": "lab",
+    "measuredFrom": "gcode",
+    "text": "LINE 4 TRAY 7",
+    "pitch": 1.3,
+    "lower": false,
+    "heads": 4,
+    "blank": false,
+    "wall": "arachne",
+    "size": 5116,
+    "verdict": "match",
+    "jsQR": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "zxing": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "allDecodedMatch": true,
+    "splits": 7,
+    "recovered": [
+      14
+    ],
+    "widths": [
+      4,
+      4,
+      3
+    ],
+    "footprint": "0c010441a674d8200ed29914103290bb7535226519756c1178215765506a1766",
+    "rawSha256": "1911e12778fe4558c233e0f5a893b8b4bc4799236770211dc65baad6d59d0728"
+  },
+  {
+    "name": "lot",
+    "measuredFrom": "gcode",
+    "text": "U1/LOT-2026/019",
+    "pitch": 1.8,
+    "lower": false,
+    "heads": 2,
+    "blank": false,
+    "wall": "classic",
+    "size": 4068,
+    "verdict": "match",
+    "jsQR": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "zxing": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "allDecodedMatch": true,
+    "splits": 1,
+    "recovered": [
+      2
+    ],
+    "widths": [
+      6,
+      5,
+      6
+    ],
+    "footprint": "9668d4ffb8b88eb06dd823711ee8fd22ddd5799b4257298e03e7b1f61022554e",
+    "rawSha256": "af6104d5ff59630067c682b86e8793dfe1702aa559d7791ba8aae8453bbb9e25"
+  },
+  {
+    "name": "muted",
+    "measuredFrom": "gcode",
+    "text": "LOT 5 MISLOAD",
+    "pitch": 1.7,
+    "lower": false,
+    "heads": 3,
+    "blank": false,
+    "wall": "classic",
+    "size": 3399,
+    "verdict": "contrast",
+    "jsQR": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "zxing": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "allDecodedMatch": null,
+    "splits": 3,
+    "recovered": [
+      6
+    ],
+    "widths": [
+      0,
+      0,
+      0
+    ],
+    "footprint": "62eb4abda04b32e43b2c0c8867e8594f0937934b23fdb946880d1253806e40d2",
+    "rawSha256": "68c50ad5aa8823d7587d959c98fc32692c3551e6d569511ae7f7c536f8b917f9"
+  },
+  {
+    "name": "shelf",
+    "measuredFrom": "gcode",
+    "text": "RACK-18/AISLE-04",
+    "pitch": 1.15,
+    "lower": false,
+    "heads": 3,
+    "blank": false,
+    "wall": "classic",
+    "size": 2516,
+    "verdict": "match",
+    "jsQR": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "zxing": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "allDecodedMatch": true,
+    "splits": 3,
+    "recovered": [
+      6
+    ],
+    "widths": [
+      2,
+      2,
+      3
+    ],
+    "footprint": "3b16a648c3f4fbaeb47e210c7ec212d2f72c102f785d1cc2781d2adcacb43938",
+    "rawSha256": "f573aae06f98a00b08ed30bded5cc66ddf5629695f174e8a538d355426ac27d2"
+  }
+]

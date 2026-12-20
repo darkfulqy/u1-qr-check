@@ -1,0 +1,511 @@
+[
+  {
+    "name": "arc130",
+    "category": "initial",
+    "text": "U1-BIN-042",
+    "pitch": 1.3,
+    "heads": 2,
+    "quiet": 4,
+    "lower": false,
+    "blank": false,
+    "wall": "arachne",
+    "colors": [
+      "#FAF9F6",
+      "#132231"
+    ]
+  },
+  {
+    "name": "arc160",
+    "category": "initial",
+    "text": "U1-BIN-042",
+    "pitch": 1.6,
+    "heads": 2,
+    "quiet": 4,
+    "lower": false,
+    "blank": false,
+    "wall": "arachne",
+    "colors": [
+      "#FAF9F6",
+      "#132231"
+    ]
+  },
+  {
+    "name": "blank",
+    "category": "initial",
+    "text": "U1-BIN-042",
+    "pitch": 1.35,
+    "heads": 1,
+    "quiet": 4,
+    "lower": false,
+    "blank": true,
+    "wall": "classic",
+    "colors": [
+      "#FCF8EA"
+    ]
+  },
+  {
+    "name": "duo105",
+    "category": "initial",
+    "text": "U1-BIN-042",
+    "pitch": 1.05,
+    "heads": 2,
+    "quiet": 4,
+    "lower": false,
+    "blank": false,
+    "wall": "classic",
+    "colors": [
+      "#F9FAF7",
+      "#162536"
+    ]
+  },
+  {
+    "name": "duo130",
+    "category": "initial",
+    "text": "U1-BIN-042",
+    "pitch": 1.3,
+    "heads": 2,
+    "quiet": 4,
+    "lower": false,
+    "blank": false,
+    "wall": "classic",
+    "colors": [
+      "#F9FAF7",
+      "#162536"
+    ]
+  },
+  {
+    "name": "duo160",
+    "category": "initial",
+    "text": "U1-BIN-042",
+    "pitch": 1.6,
+    "heads": 2,
+    "quiet": 4,
+    "lower": false,
+    "blank": false,
+    "wall": "classic",
+    "colors": [
+      "#F9FAF7",
+      "#162536"
+    ]
+  },
+  {
+    "name": "duo220",
+    "category": "initial",
+    "text": "U1-BIN-042",
+    "pitch": 2.2,
+    "heads": 2,
+    "quiet": 4,
+    "lower": false,
+    "blank": false,
+    "wall": "classic",
+    "colors": [
+      "#F9FAF7",
+      "#162536"
+    ]
+  },
+  {
+    "name": "duo70",
+    "category": "initial",
+    "text": "U1-BIN-042",
+    "pitch": 0.7,
+    "heads": 2,
+    "quiet": 4,
+    "lower": false,
+    "blank": false,
+    "wall": "classic",
+    "colors": [
+      "#F9FAF7",
+      "#162536"
+    ]
+  },
+  {
+    "name": "duo85",
+    "category": "initial",
+    "text": "U1-BIN-042",
+    "pitch": 0.85,
+    "heads": 2,
+    "quiet": 4,
+    "lower": false,
+    "blank": false,
+    "wall": "classic",
+    "colors": [
+      "#F9FAF7",
+      "#162536"
+    ]
+  },
+  {
+    "name": "duo95",
+    "category": "initial",
+    "text": "U1-BIN-042",
+    "pitch": 0.95,
+    "heads": 2,
+    "quiet": 4,
+    "lower": false,
+    "blank": false,
+    "wall": "classic",
+    "colors": [
+      "#F9FAF7",
+      "#162536"
+    ]
+  },
+  {
+    "name": "inverted",
+    "category": "initial",
+    "text": "SPARE-108",
+    "pitch": 1.35,
+    "heads": 2,
+    "quiet": 4,
+    "lower": false,
+    "blank": false,
+    "wall": "classic",
+    "colors": [
+      "#1B2636",
+      "#F6F1EB"
+    ]
+  },
+  {
+    "name": "lost",
+    "category": "initial",
+    "text": "U1-BIN-042",
+    "pitch": 1.35,
+    "heads": 3,
+    "quiet": 4,
+    "lower": false,
+    "blank": false,
+    "wall": "classic",
+    "colors": [
+      "#F9FAF7",
+      "#182E38",
+      "#F9FAF7"
+    ]
+  },
+  {
+    "name": "p100",
+    "category": "initial",
+    "text": "U1-BIN-042",
+    "pitch": 1,
+    "heads": 3,
+    "quiet": 4,
+    "lower": false,
+    "blank": false,
+    "wall": "classic",
+    "colors": [
+      "#F9FAF7",
+      "#182E38",
+      "#0C6775"
+    ]
+  },
+  {
+    "name": "p115",
+    "category": "initial",
+    "text": "U1-BIN-042",
+    "pitch": 1.15,
+    "heads": 3,
+    "quiet": 4,
+    "lower": false,
+    "blank": false,
+    "wall": "classic",
+    "colors": [
+      "#F9FAF7",
+      "#182E38",
+      "#0C6775"
+    ]
+  },
+  {
+    "name": "p160",
+    "category": "initial",
+    "text": "U1-BIN-042",
+    "pitch": 1.6,
+    "heads": 3,
+    "quiet": 4,
+    "lower": false,
+    "blank": false,
+    "wall": "classic",
+    "colors": [
+      "#F9FAF7",
+      "#182E38",
+      "#0C6775"
+    ]
+  },
+  {
+    "name": "p180",
+    "category": "initial",
+    "text": "U1-BIN-042",
+    "pitch": 1.8,
+    "heads": 3,
+    "quiet": 4,
+    "lower": false,
+    "blank": false,
+    "wall": "classic",
+    "colors": [
+      "#F9FAF7",
+      "#182E38",
+      "#0C6775"
+    ]
+  },
+  {
+    "name": "p205",
+    "category": "initial",
+    "text": "U1-BIN-042",
+    "pitch": 2.05,
+    "heads": 3,
+    "quiet": 4,
+    "lower": false,
+    "blank": false,
+    "wall": "classic",
+    "colors": [
+      "#F9FAF7",
+      "#182E38",
+      "#0C6775"
+    ]
+  },
+  {
+    "name": "p270",
+    "category": "initial",
+    "text": "U1-BIN-042",
+    "pitch": 2.7,
+    "heads": 3,
+    "quiet": 4,
+    "lower": false,
+    "blank": false,
+    "wall": "classic",
+    "colors": [
+      "#F9FAF7",
+      "#182E38",
+      "#0C6775"
+    ]
+  },
+  {
+    "name": "p65",
+    "category": "initial",
+    "text": "U1-BIN-042",
+    "pitch": 0.65,
+    "heads": 3,
+    "quiet": 4,
+    "lower": false,
+    "blank": false,
+    "wall": "classic",
+    "colors": [
+      "#F9FAF7",
+      "#182E38",
+      "#0C6775"
+    ]
+  },
+  {
+    "name": "p80",
+    "category": "initial",
+    "text": "U1-BIN-042",
+    "pitch": 0.8,
+    "heads": 3,
+    "quiet": 4,
+    "lower": false,
+    "blank": false,
+    "wall": "classic",
+    "colors": [
+      "#F9FAF7",
+      "#182E38",
+      "#0C6775"
+    ]
+  },
+  {
+    "name": "reverse",
+    "category": "initial",
+    "text": "U1-BIN-042",
+    "pitch": 1.35,
+    "heads": 2,
+    "quiet": 4,
+    "lower": true,
+    "blank": false,
+    "wall": "classic",
+    "colors": [
+      "#F9FAF7",
+      "#182E38"
+    ]
+  },
+  {
+    "name": "sample",
+    "category": "initial",
+    "text": "U1-BIN-042",
+    "pitch": 1.35,
+    "heads": 3,
+    "quiet": 4,
+    "lower": false,
+    "blank": false,
+    "wall": "classic",
+    "colors": [
+      "#F9FAF7",
+      "#182E38",
+      "#0C6775"
+    ]
+  },
+  {
+    "name": "split4",
+    "category": "initial",
+    "text": "AISLE-6/BIN-127",
+    "pitch": 1.35,
+    "heads": 4,
+    "quiet": 4,
+    "lower": false,
+    "blank": false,
+    "wall": "classic",
+    "colors": [
+      "#FCF8EA",
+      "#3D314A",
+      "#064751",
+      "#993550"
+    ]
+  },
+  {
+    "name": "tiny",
+    "category": "initial",
+    "text": "U1-BIN-042",
+    "pitch": 0.25,
+    "heads": 2,
+    "quiet": 4,
+    "lower": false,
+    "blank": false,
+    "wall": "classic",
+    "colors": [
+      "#FCF8EA",
+      "#1B2A30"
+    ]
+  },
+  {
+    "name": "top2",
+    "category": "initial",
+    "text": "U1-BIN-042",
+    "pitch": 1.35,
+    "heads": 2,
+    "quiet": 4,
+    "lower": false,
+    "blank": false,
+    "wall": "classic",
+    "colors": [
+      "#F9FAF7",
+      "#182E38"
+    ]
+  },
+  {
+    "name": "bin",
+    "category": "follow-up",
+    "text": "PART 08 V3",
+    "pitch": 1.6,
+    "heads": 2,
+    "quiet": 4,
+    "lower": true,
+    "blank": false,
+    "wall": "classic",
+    "colors": [
+      "#FBEFDD",
+      "#2C1F3B"
+    ]
+  },
+  {
+    "name": "empty",
+    "category": "follow-up",
+    "text": "NON-QR CONTROL",
+    "pitch": 1.6,
+    "heads": 1,
+    "quiet": 4,
+    "lower": false,
+    "blank": true,
+    "wall": "classic",
+    "colors": [
+      "#1F3024"
+    ]
+  },
+  {
+    "name": "fine",
+    "category": "follow-up",
+    "text": "TEST TOOL NINE",
+    "pitch": 0.21,
+    "heads": 2,
+    "quiet": 4,
+    "lower": false,
+    "blank": false,
+    "wall": "classic",
+    "colors": [
+      "#E2FBED",
+      "#273557"
+    ]
+  },
+  {
+    "name": "invert",
+    "category": "follow-up",
+    "text": "U1-PANEL-Z",
+    "pitch": 1.9,
+    "heads": 2,
+    "quiet": 4,
+    "lower": false,
+    "blank": false,
+    "wall": "classic",
+    "colors": [
+      "#132233",
+      "#F1F3EB"
+    ]
+  },
+  {
+    "name": "lab",
+    "category": "follow-up",
+    "text": "LINE 4 TRAY 7",
+    "pitch": 1.3,
+    "heads": 4,
+    "quiet": 4,
+    "lower": false,
+    "blank": false,
+    "wall": "arachne",
+    "colors": [
+      "#F8FAED",
+      "#273849",
+      "#153F3F",
+      "#55263B"
+    ]
+  },
+  {
+    "name": "lot",
+    "category": "follow-up",
+    "text": "U1/LOT-2026/019",
+    "pitch": 1.8,
+    "heads": 2,
+    "quiet": 4,
+    "lower": false,
+    "blank": false,
+    "wall": "classic",
+    "colors": [
+      "#F9FAF7",
+      "#172832"
+    ]
+  },
+  {
+    "name": "muted",
+    "category": "follow-up",
+    "text": "LOT 5 MISLOAD",
+    "pitch": 1.7,
+    "heads": 3,
+    "quiet": 4,
+    "lower": false,
+    "blank": false,
+    "wall": "classic",
+    "colors": [
+      "#FFF4DD",
+      "#17242C",
+      "#FFF4DD"
+    ]
+  },
+  {
+    "name": "shelf",
+    "category": "follow-up",
+    "text": "RACK-18/AISLE-04",
+    "pitch": 1.15,
+    "heads": 3,
+    "quiet": 4,
+    "lower": false,
+    "blank": false,
+    "wall": "classic",
+    "colors": [
+      "#F9FAF7",
+      "#0D4146",
+      "#382341"
+    ]
+  }
+]

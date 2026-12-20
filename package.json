@@ -1,0 +1,26 @@
+{
+  "name": "u1-qr-check",
+  "version": "0.1.0",
+  "private": true,
+  "license": "Apache-2.0",
+  "type": "module",
+  "description": "Offline inspection of sliced QR tags for the Snapmaker U1",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "build": "node tools/build.mjs && node tools/verify-build.mjs",
+    "format:check": "prettier --check \"src/*.mjs\" \"src/*.css\" \"test/*.mjs\" \"tools/*.mjs\" \"src/*.html\"",
+    "replay": "node tools/benchmark.mjs",
+    "check:browser": "node tools/check-browser.mjs"
+  },
+  "dependencies": {
+    "@zxing/library": "0.21.3",
+    "fflate": "0.8.4",
+    "jsqr": "1.4.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12",
+    "playwright-core": "1.66.1",
+    "prettier": "3.6.2",
+    "qrcode-generator": "2.0.4"
+  }
+}

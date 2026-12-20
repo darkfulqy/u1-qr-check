@@ -1,0 +1,58 @@
+{
+  "slicer": "Snapmaker Orca 2.4.2",
+  "mainCollection": {
+    "files": 33,
+    "emittedGcode": 33,
+    "exclusionTriangleMessage": 33,
+    "supportSpotMessage": 31
+  },
+  "additionalArchiveExports": [
+    {
+      "name": "lost",
+      "archiveSha256": "cf172298de7fb1e6282d27f501caedc7dbbebb9d87bb20b4243290025fad61e1",
+      "plateSha256": "07a312d3d3f1d6f71d3d20cb524e4dbed6c0a41f46b7bffe5f33af336c32b386",
+      "entries": [
+        {
+          "type": "plate",
+          "entry": "Metadata/plate_1.gcode",
+          "size": 371357
+        }
+      ],
+      "exitCode": 0,
+      "paths": 2008,
+      "visibleTools": [
+        0,
+        1,
+        2
+      ],
+      "checks": 3,
+      "verdict": "contrast",
+      "jsQRHits": 0,
+      "zxingHits": 0,
+      "thumbnailWarning": true
+    },
+    {
+      "name": "duo160",
+      "archiveSha256": "0ded53f2d6229349feb87b24e7366f4953cfc7f07185f332fd720206099d576c",
+      "plateSha256": "ed6a0efa3bab656f7263ce2e9f73857f3c4b536319ba142cddfba73e3a6fc9d9",
+      "entries": [
+        {
+          "type": "plate",
+          "entry": "Metadata/plate_1.gcode",
+          "size": 426816
+        }
+      ],
+      "exitCode": 0,
+      "paths": 2598,
+      "visibleTools": [
+        0,
+        1
+      ],
+      "checks": 1,
+      "verdict": "match",
+      "jsQRHits": 6,
+      "zxingHits": 6,
+      "thumbnailWarning": true
+    }
+  ]
+}
